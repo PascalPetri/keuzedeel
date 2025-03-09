@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Portfolio Pascal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <!-- Navigatieknoppen -->
+            <section class="nav-buttons">
+                <button class="nav-button">Home</button>
+                <button class="nav-button">Projects</button>
+                <button class="nav-button">Skills</button>
+                <button class="nav-button">Path</button>
+            </section>
+            
+            <!-- Zoek-sectie -->
+            <section class="search-section">
+                <button class="nav-button">Contact</button>
+            </section>
+        </nav>
+    </header>
+    
+    
+    <main>
+        <!-- Vierkante sectie onder de nav -->
+        <section class="square-section">
+            <article>
+                <h2>Homepage</h2>
+                <p>Hoi! Ik ben Pascal 👋 Welkom op mijn pagina! Hier deel ik mijn passie voor programmeren, design en meer. Of je nu komt voor inspiratie, informatie of gewoon een kijkje wilt nemen, ik hoop dat je hier een leuke tijd hebt. Als je vragen hebt of iets wilt bespreken, aarzel dan niet om contact op te nemen!</p>
+            </article>
+
+            <section class="inner-square">
+                <p>
+                    <img src="https://images.pexels.com/photos/4974912/pexels-photo-4974912.jpeg" 
+                         alt="Iemand die codeert" 
+                         style="width: 100%; height: 100%; object-fit: cover;">
+                </p>            
+            </section>
+        </section>
+
+        <section class="projects-section">
+            <h1 class="projects-title">Projects</h1>
+            <section class="square-container">
+                <section class="small-square square-1">1</section>
+                <section class="small-square square-2">2</section>
+                <section class="small-square square-3">3</section>
+                <section class="small-square square-4">4</section>
+            </section>
+        </section>
+
+        <section class="skills-section">
+            <h1 class="skills-title">Skills</h1>
+            <section class="skills-container">
+                <section class="small-square skill-1">Skill 1</section>
+                <section class="small-square skill-2">Skill 2</section>
+                <section class="small-square skill-3">Skill 3</section>
+                <section class="small-square skill-4">Skill 4</section>
+                <section class="small-square skill-5">Skill 5</section>
+                <section class="small-square skill-6">Skill 6</section>
+            </section>
+        </section>
+
+        <section class="path-section">
+            <h1 class="path-title">Path</h1>
+            <section class="timeline-wrapper">
+                <section class="timeline-container">
+                    <section class="timeline">
+                        <section class="timeline-item top">
+                            <span class="icon">📊</span>
+                            <p class="option-title">OPTION NAME</p>
+                            <p class="option-text">Lorem ipsum dolor amet, consectetur adipiscing elit.</p>
+                            <section class="year-box red">2010</section>
+                        </section>
+                        <section class="timeline-item bottom">
+                            <section class="year-box green">2012</section>
+                            <p class="option-title">OPTION NAME</p>
+                            <p class="option-text">Lorem ipsum dolor amet, consectetur adipiscing elit.</p>
+                            <span class="icon">📉</span>
+                        </section>
+                        <section class="timeline-item top">
+                            <span class="icon">💡</span>
+                            <p class="option-title">OPTION NAME</p>
+                            <p class="option-text">Lorem ipsum dolor amet, consectetur adipiscing elit.</p>
+                            <section class="year-box yellow">2014</section>
+                        </section>
+                        <section class="timeline-item bottom">
+                            <section class="year-box blue">2018</section>
+                            <p class="option-title">OPTION NAME</p>
+                            <p class="option-text">Lorem ipsum dolor amet, consectetur adipiscing elit.</p>
+                            <span class="icon">📌</span>
+                        </section>
+                        <section class="timeline-item top">
+                            <span class="icon">⚙️</span>
+                            <p class="option-title">OPTION NAME</p>
+                            <p class="option-text">Lorem ipsum dolor amet, consectetur adipiscing elit.</p>
+                            <section class="year-box purple">2020</section>
+                        </section>
+                        <section class="timeline-item bottom">
+                            <section class="year-box lightblue">2022</section>
+                            <p class="option-title">OPTION NAME</p>
+                            <p class="option-text">Lorem ipsum dolor amet, consectetur adipiscing elit.</p>
+                            <span class="icon">🏃‍♂️</span>
+                        </section>
+                    </section>
+                </section>
+            </section>
+        </section>
+
+        <section class="contact-section">
+            <h1 class="contact-title">Contact</h1>
+            <section class="contact-container">
+                <form action="mailto:justpascal04@gmail.com" method="post" enctype="text/plain">
+                    <section class="contact-inputs">
+                        <label for="name">Naam:</label>
+                        <input type="text" id="name" name="name" required>
+
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" required>
+
+                        <label for="message">Bericht:</label>
+                        <textarea id="message" name="message" rows="4" required></textarea>
+                    </section>
+
+                    <section class="contact-submit">
+                        <button type="submit">Verstuur</button>
+                    </section>
+                </form>
+            </section>
+        </section>
+
+        <section class="social-media-section">
+            <h1 class="social-media-title">media</h1>
+            <section class="social-media-container">
+                <a href="https://www.linkedin.com" target="_blank" class="social-media-icon">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/0/01/LinkedIn_Logo_2013.svg" alt="LinkedIn" />
+                </a>
+                <a href="https://www.github.com" target="_blank" class="social-media-icon">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Octicons-mark-github.svg" alt="GitHub" />
+                </a>
+                <a href="https://twitter.com" target="_blank" class="social-media-icon">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Twitter_Logo_2021.svg" alt="Twitter" />
+                </a>
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Pascal Petri. Alle rechten voorbehouden.</p>
+    </footer>
+
+</body>
+</html>
